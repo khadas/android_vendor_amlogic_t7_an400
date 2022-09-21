@@ -1,6 +1,7 @@
 soong_namespace {
     imports: [
         "device/amlogic/common",
+        "device/amlogic/t7_an400",
         "vendor/amlogic/common",
     ],
 }
